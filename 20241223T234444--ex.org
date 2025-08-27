@@ -1,0 +1,9 @@
+:PROPERTIES:
+:ID: 20241223T234444
+:END:
+#+title:    ex-
+#+filetags: :latin:element:
+#+date:     [2024-12-23 Mon 23:44]
+#+setupfile: ~/.config/emacs/org-templates/level-0-html-export-template.org
+
+* ex- : out of, from

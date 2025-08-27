@@ -1,0 +1,24 @@
+(undo-tree-save-format-version . 1)
+"7088e13eab48387aebe26bb780fa0f9f86fc4abd"
+[nil nil nil nil (26504 50383 283392 15000) 0 nil]
+([nil nil ((#("%?" 0 2 (fontified nil)) . -194) (196 . 196) (1 . 197) (t . -1)) nil (26504 50383 283390 879000) 0 nil])
+([nil nil ((205 . 213) (201 . 205) (#("." 0 1 (face org-level-1 fontified t)) . -201) (undo-tree-id0 . -1) (undo-tree-id1 . -1) (undo-tree-id2 . -1) (#("
+" 0 1 (fontified t)) . -202) (undo-tree-id3 . -1) (undo-tree-id4 . -1) (undo-tree-id5 . 1) (undo-tree-id6 . -1) (#("
+" 0 1 (fontified t)) . -203) (undo-tree-id7 . -1) (undo-tree-id8 . -1) (undo-tree-id9 . 1) (undo-tree-id10 . -1) 204 (202 . 204) (195 . 202) (#("i" 0 1 (face org-level-1 fontified t)) . -195) (undo-tree-id11 . -1) (undo-tree-id12 . -1) (undo-tree-id13 . -1) (undo-tree-id14 . -1) 196 (194 . 196) (#("k" 0 1 (face org-level-1 fontified t)) . -194) (undo-tree-id15 . -1) (undo-tree-id16 . -1) (undo-tree-id17 . -1) 195 (194 . 195)) nil (26504 50383 283386 182000) 0 nil])
+([nil nil ((#("#+filetags: :notag:
+" 0 19 (org-category "20250116T173517--leisure" face org-meta-line font-lock-fontified t fontified t) 19 20 (org-category "20250116T173517--leisure" fontified t)) . 61) (undo-tree-id18 . -19) (undo-tree-id19 . -18) (undo-tree-id20 . -18) (undo-tree-id21 . -18) (undo-tree-id22 . -18) (undo-tree-id23 . -18) (undo-tree-id24 . -18) (undo-tree-id25 . -18) (undo-tree-id26 . -18) (undo-tree-id27 . -18) (undo-tree-id28 . -18) (undo-tree-id29 . -18) (undo-tree-id30 . -18) (undo-tree-id31 . -20) 79 (t 26504 50383 300463 334000)) nil (26504 50386 845398 450000) 0 nil])
+([nil nil ((194 . 195) (t 26504 50386 863450 632000) 194) nil (26504 50391 384532 792000) 0 nil])
+([nil nil ((194 . 195) (t 26504 50391 401434 367000) 194) nil (26504 50397 155340 912000) 0 nil])
+([nil nil ((171 . 172) (t 26504 50397 172413 545000) 96) nil (26504 50400 79634 967000) 0 nil])
+([nil nil ((200 . 206) (195 . 199) (#("free" 0 4 (org-category "20250116T173517--leisure" fontified nil)) . 195) (195 . 200) (#("
+" 0 1 (fontified t)) . -195) (undo-tree-id32 . -1) (undo-tree-id33 . -1) (undo-tree-id34 . -1) (undo-tree-id35 . -1) (undo-tree-id36 . -1) 196 (195 . 196) (t 26504 50400 87402 969000) 195) nil (26504 50404 77245 935000) 0 nil])
+([nil nil ((204 . 205) (#("," 0 1 (org-category "20250116T173517--leisure" fontified t)) . -204) (undo-tree-id37 . -1) (undo-tree-id38 . -1) (undo-tree-id39 . -1) (undo-tree-id40 . -1) (undo-tree-id41 . -1) (undo-tree-id42 . -1) (undo-tree-id43 . -1) (undo-tree-id44 . -1) (undo-tree-id45 . -1) (#(" " 0 1 (org-category "20250116T173517--leisure" fontified t)) . -205) (undo-tree-id46 . -1) (undo-tree-id47 . -1) (undo-tree-id48 . -1) (undo-tree-id49 . -1) (undo-tree-id50 . -1) 206 (t 26504 50404 94388 369000)) nil (26504 50405 693962 500000) 0 nil])
+([nil nil ((205 . 206) (t 26504 50405 711382 456000)) nil (26504 50410 277391 371000) 0 nil])
+([nil nil ((195 . 197)) nil (26504 50410 277390 484000) 0 nil])
+([nil nil ((208 . 216)) nil (26504 50410 277385 984000) 0 nil])
+([nil nil ((216 . 217) (t 26504 50410 295365 631000)) nil (26504 50417 841893 136000) 0 nil])
+([nil nil ((#(" " 0 1 (org-category "20250116T173517--leisure" fontified t)) . 216) (t 26504 50417 859337 666000)) nil (26504 50435 374489 365000) 0 nil])
+([nil nil ((220 . 223) (#("e" 0 1 (org-category "20250116T173517--leisure" fontified t)) . -220) (undo-tree-id51 . -1) (undo-tree-id52 . -1) (undo-tree-id53 . -1) (undo-tree-id54 . -1) (undo-tree-id55 . -1) (#("r" 0 1 (org-category "20250116T173517--leisure" fontified t)) . -221) (undo-tree-id56 . -1) (undo-tree-id57 . -1) (undo-tree-id58 . -1) (undo-tree-id59 . -1) 222 (216 . 222) (t 26504 50435 382271 921000)) nil (26504 50484 427700 576000) 0 nil])
+([nil nil ((#("r" 0 1 (org-category "20250116T173517--leisure" fontified t)) . -222) (undo-tree-id60 . -1) (undo-tree-id61 . 1) (undo-tree-id62 . -1) (undo-tree-id63 . -1) (undo-tree-id64 . -1) (undo-tree-id65 . -1) 223 (t 26504 50484 446081 45000)) nil (26504 50486 900970 351000) 0 nil])
+([nil current ((216 . 246) (#("licere" 0 6 (org-category "20250116T173517--leisure" fontified t)) . -216) (undo-tree-id66 . -6) (undo-tree-id67 . -5) (undo-tree-id68 . -6) (undo-tree-id69 . -6) (undo-tree-id70 . -6) (undo-tree-id71 . -6) (undo-tree-id72 . -5) (undo-tree-id73 . -6) (undo-tree-id74 . -5) (t 26504 50486 918071 178000)) nil (26504 50494 198861 754000) 0 nil])
+nil

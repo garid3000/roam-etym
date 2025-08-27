@@ -1,0 +1,10 @@
+:PROPERTIES:
+:ID: 20241225T123720
+:END:
+#+title:    christmas
+#+date:     [2024-12-25 Wed 12:37]
+#+setupfile: ~/.config/emacs/org-templates/level-0-html-export-template.org
+
+* chirstmas
+
+christ + mas  = Crīstes + mæsse ([[id:20241225T124127][mass]])

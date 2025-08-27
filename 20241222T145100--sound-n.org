@@ -1,0 +1,9 @@
+:PROPERTIES:
+:ID: 20241222T145100
+:END:
+#+title:    sound (n.)
+#+date:     [2024-12-22 Sun 14:51]
+#+setupfile: ~/.config/emacs/org-templates/level-0-html-export-template.org
+* sound
+
+Sound - soun (french) - [[id:20241222T145210][sonus]] (latin) - [[id:20241222T144953][*swen-]] (pie).

@@ -1,0 +1,10 @@
+:PROPERTIES:
+:ID: 20241220T141032
+:END:
+#+title:    samt
+#+filetags: :arabic:
+#+date:     [2024-12-20 Fri 14:10]
+#+setupfile: ~/.config/emacs/org-templates/level-0-html-export-template.org
+
+* samt
+Road, ways, direction (also may/probably includes spiritual connotation)

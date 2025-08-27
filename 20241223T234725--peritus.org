@@ -1,0 +1,10 @@
+:PROPERTIES:
+:ID: 20241223T234725
+:END:
+#+title:    peritus
+#+filetags: :latin:
+#+date:     [2024-12-23 Mon 23:47]
+#+setupfile: ~/.config/emacs/org-templates/level-0-html-export-template.org
+
+* peritus: experience?, tested
+From: [[id:20241223T234620][*per-]] (pie: try, risk)

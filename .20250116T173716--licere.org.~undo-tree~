@@ -1,0 +1,12 @@
+(undo-tree-save-format-version . 1)
+"07a006e9df607860b7bb724924f45eae82a2f8dc"
+[nil nil nil nil (26504 50492 493915 168000) 0 nil]
+([nil nil ((#("%?" 0 2 (fontified nil)) . -193) (195 . 195) (1 . 196) (t . -1)) nil (26504 50492 493909 436000) 0 nil])
+([nil nil ((#("#+filetags: :notag:
+" 0 19 (face org-meta-line font-lock-fontified t org-category "20250116T173716--licere" fontified t) 19 20 (org-category "20250116T173716--licere" fontified t)) . 60) (undo-tree-id0 . -20) (undo-tree-id1 . -19) (t 26504 50492 511048 762000)) nil (26504 50497 800305 832000) 0 nil])
+([nil nil ((60 . 80) (t 26504 50497 818027 379000)) nil (26504 50503 182518 189000) 0 nil])
+([nil nil ((190 . 191) (t 26504 50503 200005 575000) 115) nil (26504 50507 201369 424000) 0 nil])
+([nil nil ((#("r" 0 1 (face org-level-1 org-category "20250116T173716--licere" fontified t)) . -200) (undo-tree-id2 . -1) (undo-tree-id3 . -1) (undo-tree-id4 . -1) (undo-tree-id5 . -1) 201 (194 . 201)) nil (26504 50507 201366 121000) 0 nil])
+([nil nil ((205 . 216) (#("b" 0 1 (face org-level-1 org-category "20250116T173716--licere" fontified t)) . -205) (undo-tree-id6 . -1) (undo-tree-id7 . -1) (undo-tree-id8 . -1) (undo-tree-id9 . -1) (undo-tree-id10 . -1) (#(" " 0 1 (face org-level-1 org-category "20250116T173716--licere" fontified t)) . -206) (undo-tree-id11 . -1) (undo-tree-id12 . -1) (undo-tree-id13 . -1) (undo-tree-id14 . -1) 207 (200 . 207) (t 26504 50507 208989 274000)) nil (26504 50531 452232 784000) 0 nil])
+([nil current ((#("-" 0 1 (fontified t)) . -217) (undo-tree-id15 . -1) (undo-tree-id16 . -1) (undo-tree-id17 . -1) (undo-tree-id18 . -1) (undo-tree-id19 . -1) (undo-tree-id20 . -1) (#(" " 0 1 (fontified t)) . -218) (undo-tree-id21 . -1) (undo-tree-id22 . -1) (undo-tree-id23 . -1) (undo-tree-id24 . -1) 219 (217 . 219) (216 . 217) (t 26504 50531 469889 365000) 215) nil (26504 50534 414486 196000) 0 nil])
+nil

@@ -1,0 +1,10 @@
+:PROPERTIES:
+:ID: 20250130T161200
+:END:
+#+title:    encore
+#+filetags: :notag:
+#+date:     [2025-01-30 Thu 16:12]
+#+setupfile: ~/.config/emacs/org-templates/level-0-html-export-template.org
+
+* encore: when audience wanted to repeat the (live?) Performance. (e.g. music)
+- TBH, I just thought it was a song name haha

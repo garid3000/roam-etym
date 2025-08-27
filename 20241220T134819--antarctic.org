@@ -1,0 +1,8 @@
+:PROPERTIES:
+:ID: 20241220T134819
+:END:
+#+title:    antarctic
+#+date:     [2024-12-20 Fri 13:48]
+#+setupfile: ~/.config/emacs/org-templates/level-0-html-export-template.org
+* antarctic
+[[id:20241220T134845][anti]] + [[id:20241220T133500][arctic]]  

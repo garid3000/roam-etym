@@ -1,0 +1,18 @@
+(undo-tree-save-format-version . 1)
+"b38c03686f6bfcd06e86fd77cdc060eca6b1f989"
+[nil nil nil nil (26473 30717 321178 393000) 0 nil]
+([nil nil ((#("%?" 0 2 (fontified nil)) . -194) (196 . 196) (1 . 197) (t . -1)) nil (26473 30717 321172 887000) 0 nil])
+([nil nil ((191 . 192) (t 26473 30717 325480 982000) 116) nil (26473 30723 461838 108000) 0 nil])
+([nil nil ((195 . 202)) nil (26473 30723 461831 914000) 0 nil])
+([nil nil ((#("k" 0 1 (face org-level-1 org-category "20241223T234725--peritus" fontified t)) . -202) (undo-tree-id0 . -1) (undo-tree-id1 . -1) (undo-tree-id2 . -1) (undo-tree-id3 . -1) (undo-tree-id4 . -1) (undo-tree-id5 . -1) (undo-tree-id6 . -1) (undo-tree-id7 . -1) (undo-tree-id8 . -1) (undo-tree-id9 . -1) (#("k" 0 1 (face org-level-1 org-category "20241223T234725--peritus" fontified t)) . -203) (undo-tree-id10 . -1) (undo-tree-id11 . -1) (undo-tree-id12 . -1) (undo-tree-id13 . -1) (undo-tree-id14 . -1) (undo-tree-id15 . -1) (undo-tree-id16 . -1) (undo-tree-id17 . -1) (#("k" 0 1 (face org-level-1 org-category "20241223T234725--peritus" fontified t)) . -204) (undo-tree-id18 . -1) (undo-tree-id19 . -1) (undo-tree-id20 . -1) (undo-tree-id21 . -1) (undo-tree-id22 . -1) (undo-tree-id23 . -1) (#("k" 0 1 (face org-level-1 org-category "20241223T234725--peritus" fontified t)) . -205) (undo-tree-id24 . -1) (undo-tree-id25 . -1) (undo-tree-id26 . -1) (undo-tree-id27 . -1) 206 (202 . 206) (t 26473 30723 467481 407000)) nil (26473 30726 462853 672000) 0 nil])
+([nil nil ((#("#+filetags: :notag:
+" 0 19 (face org-meta-line font-lock-fontified t org-category "20241223T234725--peritus" fontified t) 19 20 (org-category "20241223T234725--peritus" fontified t)) . 61) (undo-tree-id28 . -8) (undo-tree-id29 . -19) (undo-tree-id30 . -8) (undo-tree-id31 . -8) (undo-tree-id32 . -8) (undo-tree-id33 . -8) (undo-tree-id34 . -20) 69 (t 26473 30726 468481 615000)) nil (26473 30732 393197 294000) 0 nil])
+([nil nil ((61 . 81) (t 26473 30732 398482 26000)) nil (26473 30735 408435 218000) 0 nil])
+([nil nil ((209 . 223) (207 . 209) (#("o" 0 1 (face org-level-1 org-category "20241223T234725--peritus" fontified t)) . -207) (undo-tree-id35 . -1) (undo-tree-id36 . -1) (undo-tree-id37 . -1) (undo-tree-id38 . -1) (undo-tree-id39 . -1) (undo-tree-id40 . -1) (#("e" 0 1 (face org-level-1 org-category "20241223T234725--peritus" fontified t)) . -208) (undo-tree-id41 . -1) (undo-tree-id42 . -1) (undo-tree-id43 . -1) (undo-tree-id44 . -1) 209 (202 . 209) (t 26473 30735 413482 234000)) nil (26473 30745 837467 196000) 0 nil])
+([nil nil ((228 . 230) (#(" " 0 1 (fontified t)) . -228) (undo-tree-id45 . -1) (undo-tree-id46 . -1) (undo-tree-id47 . -1) (undo-tree-id48 . -1) (undo-tree-id49 . -1) (undo-tree-id50 . -1) (#(":" 0 1 (fontified t)) . -229) (undo-tree-id51 . -1) (undo-tree-id52 . -1) (undo-tree-id53 . -1) (undo-tree-id54 . -1) 230 (229 . 230) (224 . 228) (#("from" 0 4 (fontified nil)) . 224) (224 . 229) (223 . 224) (t 26473 30745 843482 956000) 222) nil (26473 30751 341888 239000) 0 nil])
+([nil nil ((nil rear-nonsticky nil 230 . 231) (#("
+" 0 1 (fontified nil org-category "20241223T234406--expert")) . -278) (230 . 279) 229) nil (26473 30751 341869 649000) 0 nil])
+([nil current ((229 . 230) (#("
+" 0 1 (fontified t org-category "20241223T234725--peritus")) . -229) (undo-tree-id55 . -1) (#(" " 0 1 (org-category "20241223T234725--peritus" fontified nil)) . 229) (undo-tree-id56 . -1) (undo-tree-id57 . -1) (undo-tree-id58 . -1) (undo-tree-id59 . -1) (undo-tree-id60 . -1) (#("
+" 0 1 (org-category "20241223T234725--peritus" rear-nonsticky t fontified t)) . -230) (undo-tree-id61 . -1) (undo-tree-id62 . -1) (undo-tree-id63 . -1) (undo-tree-id64 . -1) 224 (t 26473 30751 346483 338000)) nil (26473 30752 813689 491000) 0 nil])
+nil

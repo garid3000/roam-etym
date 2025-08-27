@@ -1,0 +1,8 @@
+(undo-tree-save-format-version . 1)
+"f9e22a962fde988e6e731419635fdc499161a767"
+[nil nil nil nil (26473 30652 228940 228000) 0 nil]
+([nil nil ((#("%?" 0 2 (fontified nil)) . -192) (194 . 194) (1 . 195) (t . -1)) nil (26473 30652 228935 45000) 0 nil])
+([nil nil ((#("#+filetags: :notag:
+" 0 19 (face org-meta-line font-lock-fontified t org-category "20241223T234620--per" fontified t) 19 20 (org-category "20241223T234620--per" fontified t)) . 59) (undo-tree-id0 . -19) (undo-tree-id1 . -20) (t 26473 30652 234476 475000)) nil (26473 30779 239962 37000) 0 nil])
+([nil current ((59 . 77) (t 26473 30779 245485 269000)) nil (26473 30783 900117 174000) 0 nil])
+nil

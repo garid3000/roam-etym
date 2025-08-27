@@ -1,0 +1,12 @@
+:PROPERTIES:
+:ID: 20241222T181747
+:END:
+#+title:    socket
+#+filetags: :notag:
+#+date:     [2024-12-22 Sun 18:17]
+#+setupfile: ~/.config/emacs/org-templates/level-0-html-export-template.org
+
+Meaning: hollow part. Something that holds another thing.
+I thought it would be related to socks, but appertly not?
+
+Original meaning: soket: type of spearhead

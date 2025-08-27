@@ -1,0 +1,6 @@
+(undo-tree-save-format-version . 1)
+"4b01188eb55c795a5ab4158074c6dca8d9773b25"
+[nil nil nil nil (26471 43574 621071 274000) 0 nil]
+([nil nil ((nil rear-nonsticky nil 198 . 199) (nil fontified nil 193 . 199) (193 . 199) 192) nil (26471 43574 729500 259000) 0 nil])
+([nil current ((201 . 206) (#("l" 0 1 (face org-level-1 fontified t)) . -201) (undo-tree-id0 . -1) (undo-tree-id1 . -1) (undo-tree-id2 . -1) 202 (199 . 202) (#(" " 0 1 (face org-level-1 fontified t)) . -199) (undo-tree-id3 . -1) (undo-tree-id4 . -1) (undo-tree-id5 . -1) 200 (199 . 200)) nil (26471 43574 729495 774000) 0 nil])
+nil

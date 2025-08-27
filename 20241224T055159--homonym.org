@@ -1,0 +1,8 @@
+:PROPERTIES:
+:ID: 20241224T055159
+:END:
+#+title:    homonym
+#+filetags: :notag:
+#+date:     [2024-12-24 Tue 05:51]
+#+setupfile: ~/.config/emacs/org-templates/level-0-html-export-template.org
+* same name?

@@ -1,0 +1,8 @@
+:PROPERTIES:
+:ID: 20241222T144338
+:END:
+#+title:    consonant
+#+date:     [2024-12-22 Sun 14:43]
+#+setupfile: ~/.config/emacs/org-templates/level-0-html-export-template.org
+* Consonant (giiguulegch) vs. vowel 
+Com/[[id:20241222T145427][con]] (together) + sonare (make sound/noise. From [[id:20241222T144953][*swen-]]  to sound)

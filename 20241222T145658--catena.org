@@ -1,0 +1,8 @@
+:PROPERTIES:
+:ID: 20241222T145658
+:END:
+#+title:    catena
+#+filetags: :latin:
+#+date:     [2024-12-22 Sun 14:56]
+#+setupfile: ~/.config/emacs/org-templates/level-0-html-export-template.org
+* catena: chain

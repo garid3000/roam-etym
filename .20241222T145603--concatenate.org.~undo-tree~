@@ -1,0 +1,20 @@
+(undo-tree-save-format-version . 1)
+"af32d2942da4b9de1675c03a7c789f42a33bb755"
+[nil nil nil nil (26471 43510 942798 118000) 0 nil]
+([nil nil ((#("%?" 0 2 (fontified nil)) . -198) (200 . 200) (1 . 201) (t . -1)) nil (26471 43510 942792 200000) 0 nil])
+([nil nil ((#("#+filetags: :notag:
+" 0 19 (org-category "20241222T145603--concatenate" face org-meta-line font-lock-fontified t fontified t) 19 20 (org-category "20241222T145603--concatenate" fontified t)) . 65) (undo-tree-id0 . -20) (undo-tree-id1 . -19) (t 26471 43510 966256 770000)) nil (26471 43512 668659 486000) 0 nil])
+([nil nil ((189 . 194) (#("a" 0 1 (face org-level-1 org-category "20241222T145603--concatenate" fontified t)) . -189) (undo-tree-id2 . -1) (undo-tree-id3 . -1) (undo-tree-id4 . -1) (undo-tree-id5 . -1) (undo-tree-id6 . -1) (undo-tree-id7 . -1) (#("t" 0 1 (face org-level-1 org-category "20241222T145603--concatenate" fontified t)) . -190) (undo-tree-id8 . -1) (undo-tree-id9 . -1) (undo-tree-id10 . -1) (undo-tree-id11 . -1) 191 (185 . 191) (#(" " 0 1 (face org-level-1 org-category "20241222T145603--concatenate" fontified t)) . -185) (undo-tree-id12 . -1) (undo-tree-id13 . -1) (undo-tree-id14 . -1) (undo-tree-id15 . -1) 186 (177 . 186) (t 26471 43512 680304 315000)) nil (26471 43518 364395 973000) 0 nil])
+([nil nil ((195 . 196) (t 26471 43518 382456 68000) 193) nil (26471 43533 114127 820000) 0 nil])
+([nil nil ((197 . 198) 197) nil (26471 43533 114740 232000) 0 nil])
+([nil nil ((197 . 225)) nil (26471 43537 458054 953000) 0 nil] [nil nil ((197 . 200) (#("con" 0 3 (org-category "20241222T145603--concatenate" fontified nil)) . 197) (197 . 201)) ((#("con-" 0 3 (org-category "20241222T145603--concatenate" fontified nil) 3 4 (org-category "20241222T145603--concatenate" fontified nil)) . 197) (197 . 200) (#("Con" 0 3 (org-category "20241222T145603--concatenate" fontified t)) . 197) (undo-tree-id16 . -3) (undo-tree-id17 . -3) (undo-tree-id18 . -3) (undo-tree-id19 . -3) (undo-tree-id20 . -3)) (26471 43533 114122 257000) 0 nil])
+([nil nil ((225 . 228)) nil (26471 43537 458050 652000) 0 nil])
+nil
+([nil nil ((228 . 234) (t 26471 43537 474893 763000)) nil (26471 43553 624601 377000) 0 nil])
+([nil nil ((237 . 241) (#("a" 0 1 (org-category "20241222T145603--concatenate" fontified t)) . -237) (undo-tree-id21 . -1) (undo-tree-id22 . -1) (undo-tree-id23 . -1) (undo-tree-id24 . -1) (undo-tree-id25 . -1) (undo-tree-id26 . -1) (#("h" 0 1 (org-category "20241222T145603--concatenate" fontified t)) . -238) (undo-tree-id27 . -1) (undo-tree-id28 . -1) (undo-tree-id29 . -1) (undo-tree-id30 . -1) 239 (236 . 239) (234 . 237) (t 26471 43553 632183 841000)) nil (26471 43556 440499 744000) 0 nil])
+([nil nil ((228 . 258) (#("catena" 0 6 (org-category "20241222T145603--concatenate" fontified t)) . -228) (undo-tree-id31 . -6) (undo-tree-id32 . -5) (undo-tree-id33 . -6) (undo-tree-id34 . -6) (undo-tree-id35 . -6) (undo-tree-id36 . -5) (undo-tree-id37 . -6) (undo-tree-id38 . -5) (t 26471 43556 448227 227000)) nil (26471 43575 684470 332000) 0 nil])
+([nil nil ((227 . 236) (226 . 228) (#("9" 0 1 (org-category "20241222T145603--concatenate" fontified t)) . -226) (undo-tree-id42 . -1) (undo-tree-id43 . -1) (undo-tree-id44 . -1) (undo-tree-id45 . -1) 227 (226 . 227) (t 26471 43575 692469 535000)) nil (26471 43582 676507 253000) 0 nil])
+([nil nil ((#(" " 0 1 (org-category "20241222T145603--concatenate" fontified t)) . 235) (undo-tree-id39 . -1) (undo-tree-id40 . -1) (undo-tree-id41 . -1)) nil (26471 43582 676503 313000) 0 nil])
+([nil nil ((236 . 237)) nil (26471 43582 676490 408000) 0 nil])
+([nil current ((277 . 278) (t 26471 43582 694535 107000)) nil (26471 43583 621143 362000) 0 nil])
+nil

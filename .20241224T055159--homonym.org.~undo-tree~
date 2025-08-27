@@ -1,0 +1,9 @@
+(undo-tree-save-format-version . 1)
+"2b4b08499c5ff47e9e441cf4e4552af8b34e2e9e"
+[nil nil nil nil (26473 52595 986861 944000) 0 nil]
+([nil nil ((#("%?" 0 2 (fontified nil)) . -194) (196 . 196) (1 . 197) (t . -1)) nil (26473 52595 986856 530000) 0 nil])
+([nil nil ((193 . 199) (t 26473 52596 995 918000)) nil (26473 52610 945649 132000) 0 nil])
+([nil nil ((#("  " 0 1 (face org-level-1 org-category "20241224T055159--homonym" fontified t) 1 2 (face org-level-1 org-category "20241224T055159--homonym" fontified t)) . 198) (undo-tree-id22 . 1) (undo-tree-id23 . -1) (undo-tree-id24 . -2) (undo-tree-id25 . -2) (t 26473 52610 950996 953000)) nil (26473 52617 575797 330000) 0 nil])
+([nil nil ((199 . 203) (#("a" 0 1 (face org-level-1 org-category "20241224T055159--homonym" fontified t)) . -199) (undo-tree-id0 . -1) (undo-tree-id1 . -1) (undo-tree-id2 . -1) (undo-tree-id3 . -1) (undo-tree-id4 . -1) (undo-tree-id5 . -1) (undo-tree-id6 . -1) (#("n" 0 1 (face org-level-1 org-category "20241224T055159--homonym" fontified t)) . -200) (undo-tree-id7 . -1) (undo-tree-id8 . -1) (undo-tree-id9 . -1) (undo-tree-id10 . -1) (undo-tree-id11 . -1) (undo-tree-id12 . -1) (#("e" 0 1 (face org-level-1 org-category "20241224T055159--homonym" fontified t)) . -201) (undo-tree-id13 . -1) (undo-tree-id14 . -1) (undo-tree-id15 . -1) (undo-tree-id16 . -1) (undo-tree-id17 . -1) (#("m" 0 1 (face org-level-1 org-category "20241224T055159--homonym" fontified t)) . -202) (undo-tree-id18 . -1) (undo-tree-id19 . -1) (undo-tree-id20 . -1) (undo-tree-id21 . -1) 203 (198 . 203)) nil (26473 52617 575792 915000) 0 nil])
+([nil current ((203 . 204)) nil (26473 52617 575758 926000) 0 nil])
+nil
